@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug DeborishI_traits",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/DeborishI_traits/target/debug/deborishi_traits",
+      "args": [],
+      "cwd": "${workspaceFolder}/DeborishI_traits",
+      "preLaunchTask": "cargo build"
+    }
+  ]
+}

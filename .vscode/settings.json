@@ -1,0 +1,11 @@
+{
+  "terminal.integrated.defaultProfile.linux": "bash",
+  "terminal.integrated.profiles.linux": {
+    "bash": {
+      "path": "/bin/bash"
+    }
+  },
+  "terminal.integrated.env.linux": {
+    "PATH": "${env:PATH}:/home/codespace/.cargo/bin"
+  }
+}

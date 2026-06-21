@@ -1,0 +1,9 @@
+[package]
+name = "deborishi_traits"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name <you@example.com>"]
+description = "DeborishI_traits Rust project"
+license = "MIT"
+
+[dependencies]
